@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.brutal-shadow {
+  box-shadow: 8px 8px 0px 0px #0A0A0A;
+}
+
+.brutal-shadow-lg {
+  box-shadow: 12px 12px 0px 0px #0A0A0A;
+}
+
+.brutal-shadow-xl {
+  box-shadow: 16px 16px 0px 0px #0A0A0A;
+}
+
+.brutal-text-shadow {
+  text-shadow: 4px 4px 0px #0A0A0A;
+}
+
+.scroll-observe {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-observe.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 12px 12px 0px 0px #0A0A0A;
+}
+
+@keyframes slide-in-right {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-left {
+  0% {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.8s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.8s ease-out forwards;
+}
